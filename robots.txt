@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+Crawl-delay: 1
+
+Sitemap: https://serviceaitools.com/sitemap.xml

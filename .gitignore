@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm/
+
+# Lock files (keep package-lock.json for consistency)
+# Uncomment if using different package managers:
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# Build artifacts
+dist/
+build/
+out/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Cache directories
+.cache/
+.parcel-cache/
+.vercel/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
